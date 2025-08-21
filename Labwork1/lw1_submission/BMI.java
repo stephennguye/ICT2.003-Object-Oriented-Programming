@@ -1,0 +1,9 @@
+public class BMI {
+    public static void main(String[] args) {
+        double weight = Double.parseDouble(args[0]); // kg
+        double height = Double.parseDouble(args[1]); // meters
+
+        double bmi = weight / (height * height);
+        System.out.println("BMI = " + bmi);
+    }
+}
